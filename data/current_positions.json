@@ -1,0 +1,386 @@
+{
+  "call_position": {
+    "launch_time": "2025-10-27T13:51:07Z",
+    "notional_type": "vanilla",
+    "initial_margin": "0.5",
+    "default_leverage": "100.000000000000000000",
+    "symbol": "C-BTC-114200-281025",
+    "initial_margin_scaling_factor": "0.00002",
+    "settlement_price": null,
+    "quoting_asset": {
+      "base_withdrawal_fee": "0.000000000000000000",
+      "id": 3,
+      "interest_credit": false,
+      "interest_slabs": null,
+      "kyc_deposit_limit": "0.000000000000000000",
+      "kyc_withdrawal_limit": "0.000000000000000000",
+      "min_withdrawal_amount": "0.000000000000000000",
+      "minimum_precision": 2,
+      "name": "US Dollar",
+      "networks": [
+        {
+          "allowed_deposit_groups": null,
+          "base_withdrawal_fee": "0",
+          "deposit_status": "enabled",
+          "memo_required": false,
+          "min_deposit_amount": "5.000000000000000000",
+          "min_withdrawal_amount": "5.000000000000000000",
+          "minimum_deposit_confirmations": 2,
+          "network": "INR_BANKING",
+          "variable_withdrawal_fee": "0",
+          "withdrawal_status": "enabled"
+        }
+      ],
+      "precision": 8,
+      "sort_priority": null,
+      "symbol": "USD",
+      "variable_withdrawal_fee": "0.000000000000000000"
+    },
+    "state": "live",
+    "settling_asset": {
+      "base_withdrawal_fee": "0.000000000000000000",
+      "id": 3,
+      "interest_credit": false,
+      "interest_slabs": null,
+      "kyc_deposit_limit": "0.000000000000000000",
+      "kyc_withdrawal_limit": "0.000000000000000000",
+      "min_withdrawal_amount": "0.000000000000000000",
+      "minimum_precision": 2,
+      "name": "US Dollar",
+      "networks": [
+        {
+          "allowed_deposit_groups": null,
+          "base_withdrawal_fee": "0",
+          "deposit_status": "enabled",
+          "memo_required": false,
+          "min_deposit_amount": "5.000000000000000000",
+          "min_withdrawal_amount": "5.000000000000000000",
+          "minimum_deposit_confirmations": 2,
+          "network": "INR_BANKING",
+          "variable_withdrawal_fee": "0",
+          "withdrawal_status": "enabled"
+        }
+      ],
+      "precision": 8,
+      "sort_priority": null,
+      "symbol": "USD",
+      "variable_withdrawal_fee": "0.000000000000000000"
+    },
+    "id": 157223,
+    "liquidation_penalty_factor": "1",
+    "position_size_limit": 10000000,
+    "price_band": "100",
+    "is_quanto": false,
+    "underlying_asset": {
+      "base_withdrawal_fee": "0.000000000000000000",
+      "id": 2,
+      "interest_credit": false,
+      "interest_slabs": null,
+      "kyc_deposit_limit": "0.000000000000000000",
+      "kyc_withdrawal_limit": "0.000000000000000000",
+      "min_withdrawal_amount": "0.000000000000000000",
+      "minimum_precision": 4,
+      "name": "Bitcoin",
+      "networks": [
+        {
+          "allowed_deposit_groups": null,
+          "base_withdrawal_fee": "0.0005",
+          "deposit_status": "disabled",
+          "memo_required": false,
+          "min_deposit_amount": "0.000000000000000000",
+          "min_withdrawal_amount": "0.001000000000000000",
+          "minimum_deposit_confirmations": 1,
+          "network": "BTC",
+          "variable_withdrawal_fee": "0",
+          "withdrawal_status": "disabled"
+        }
+      ],
+      "precision": 8,
+      "sort_priority": 1,
+      "symbol": "BTC",
+      "variable_withdrawal_fee": "0.000000000000000000"
+    },
+    "funding_method": "mark_price",
+    "tick_size": "0.5",
+    "contract_unit_currency": "BTC",
+    "annualized_funding": "0",
+    "max_leverage_notional": "100000",
+    "short_description": "BTC  Call",
+    "product_specs": {
+      "backup_vol_expiry_time": 31536000,
+      "max_deviation_from_external_vol": 0.75,
+      "max_lower_deviation_from_external_vol": 0.75,
+      "max_upper_deviation_from_external_vol": 0.5,
+      "max_volatility": 3,
+      "min_volatility": 0.1,
+      "only_reduce_only_orders_allowed": false,
+      "premium_commission_rate": 0.1,
+      "vol_calculation_method": "orderbook",
+      "vol_expiry_time": 31536000
+    },
+    "maker_commission_rate": "0.0003",
+    "disruption_reason": null,
+    "taker_commission_rate": "0.0003",
+    "barrier_price": null,
+    "strike_price": "114200",
+    "auction_finish_time": null,
+    "settlement_time": "2025-10-28T12:00:00Z",
+    "contract_type": "call_options",
+    "maintenance_margin_scaling_factor": "0.00001",
+    "auction_start_time": "2025-10-27T13:51:07Z",
+    "insurance_fund_margin_contribution": "1",
+    "impact_size": 10000,
+    "maintenance_margin": "0.25",
+    "ui_config": {
+      "default_trading_view_candle": "120",
+      "leverage_slider_values": [
+        1,
+        2,
+        5,
+        10,
+        25,
+        50,
+        100,
+        200
+      ],
+      "price_clubbing_values": [
+        0.01,
+        0.1,
+        0.5,
+        1,
+        2.5
+      ],
+      "show_bracket_orders": false,
+      "sort_priority": 2,
+      "tags": [
+        "New"
+      ]
+    },
+    "basis_factor_max_limit": "10000",
+    "description": "BTC call option expiring on 28-10-2025",
+    "spot_index": {
+      "config": {
+        "price_alert_enabled": true,
+        "quoting_asset": "USD",
+        "service_id": 1,
+        "underlying_asset": "BTC"
+      },
+      "constituent_exchanges": [],
+      "constituent_indices": {
+        "expression": "${e1} * ${e2}",
+        "indices": {
+          "e1": ".DEXBTUSDT",
+          "e2": ".DEUSDTUSD"
+        }
+      },
+      "description": "",
+      "health_interval": 300,
+      "id": 1,
+      "impact_size": "1.000000000000000000",
+      "index_type": "spot_pair",
+      "is_composite": true,
+      "price_method": "orderbook",
+      "quoting_asset_id": 3,
+      "symbol": ".DEXBTUSD",
+      "tick_size": "0.500000000000000000",
+      "underlying_asset_id": 2
+    },
+    "trading_status": "operational",
+    "contract_value": "0.001"
+  },
+  "put_position": {
+    "launch_time": "2025-10-27T13:51:02Z",
+    "notional_type": "vanilla",
+    "initial_margin": "0.5",
+    "default_leverage": "100.000000000000000000",
+    "symbol": "P-BTC-114200-281025",
+    "initial_margin_scaling_factor": "0.00002",
+    "settlement_price": null,
+    "quoting_asset": {
+      "base_withdrawal_fee": "0.000000000000000000",
+      "id": 3,
+      "interest_credit": false,
+      "interest_slabs": null,
+      "kyc_deposit_limit": "0.000000000000000000",
+      "kyc_withdrawal_limit": "0.000000000000000000",
+      "min_withdrawal_amount": "0.000000000000000000",
+      "minimum_precision": 2,
+      "name": "US Dollar",
+      "networks": [
+        {
+          "allowed_deposit_groups": null,
+          "base_withdrawal_fee": "0",
+          "deposit_status": "enabled",
+          "memo_required": false,
+          "min_deposit_amount": "5.000000000000000000",
+          "min_withdrawal_amount": "5.000000000000000000",
+          "minimum_deposit_confirmations": 2,
+          "network": "INR_BANKING",
+          "variable_withdrawal_fee": "0",
+          "withdrawal_status": "enabled"
+        }
+      ],
+      "precision": 8,
+      "sort_priority": null,
+      "symbol": "USD",
+      "variable_withdrawal_fee": "0.000000000000000000"
+    },
+    "state": "live",
+    "settling_asset": {
+      "base_withdrawal_fee": "0.000000000000000000",
+      "id": 3,
+      "interest_credit": false,
+      "interest_slabs": null,
+      "kyc_deposit_limit": "0.000000000000000000",
+      "kyc_withdrawal_limit": "0.000000000000000000",
+      "min_withdrawal_amount": "0.000000000000000000",
+      "minimum_precision": 2,
+      "name": "US Dollar",
+      "networks": [
+        {
+          "allowed_deposit_groups": null,
+          "base_withdrawal_fee": "0",
+          "deposit_status": "enabled",
+          "memo_required": false,
+          "min_deposit_amount": "5.000000000000000000",
+          "min_withdrawal_amount": "5.000000000000000000",
+          "minimum_deposit_confirmations": 2,
+          "network": "INR_BANKING",
+          "variable_withdrawal_fee": "0",
+          "withdrawal_status": "enabled"
+        }
+      ],
+      "precision": 8,
+      "sort_priority": null,
+      "symbol": "USD",
+      "variable_withdrawal_fee": "0.000000000000000000"
+    },
+    "id": 157222,
+    "liquidation_penalty_factor": "1",
+    "position_size_limit": 10000000,
+    "price_band": "100",
+    "is_quanto": false,
+    "underlying_asset": {
+      "base_withdrawal_fee": "0.000000000000000000",
+      "id": 2,
+      "interest_credit": false,
+      "interest_slabs": null,
+      "kyc_deposit_limit": "0.000000000000000000",
+      "kyc_withdrawal_limit": "0.000000000000000000",
+      "min_withdrawal_amount": "0.000000000000000000",
+      "minimum_precision": 4,
+      "name": "Bitcoin",
+      "networks": [
+        {
+          "allowed_deposit_groups": null,
+          "base_withdrawal_fee": "0.0005",
+          "deposit_status": "disabled",
+          "memo_required": false,
+          "min_deposit_amount": "0.000000000000000000",
+          "min_withdrawal_amount": "0.001000000000000000",
+          "minimum_deposit_confirmations": 1,
+          "network": "BTC",
+          "variable_withdrawal_fee": "0",
+          "withdrawal_status": "disabled"
+        }
+      ],
+      "precision": 8,
+      "sort_priority": 1,
+      "symbol": "BTC",
+      "variable_withdrawal_fee": "0.000000000000000000"
+    },
+    "funding_method": "mark_price",
+    "tick_size": "0.5",
+    "contract_unit_currency": "BTC",
+    "annualized_funding": "0",
+    "max_leverage_notional": "100000",
+    "short_description": "BTC  Put",
+    "product_specs": {
+      "backup_vol_expiry_time": 31536000,
+      "max_deviation_from_external_vol": 0.75,
+      "max_lower_deviation_from_external_vol": 0.75,
+      "max_upper_deviation_from_external_vol": 0.5,
+      "max_volatility": 3,
+      "min_volatility": 0.1,
+      "only_reduce_only_orders_allowed": false,
+      "premium_commission_rate": 0.1,
+      "vol_calculation_method": "orderbook",
+      "vol_expiry_time": 31536000
+    },
+    "maker_commission_rate": "0.0003",
+    "disruption_reason": null,
+    "taker_commission_rate": "0.0003",
+    "barrier_price": null,
+    "strike_price": "114200",
+    "auction_finish_time": null,
+    "settlement_time": "2025-10-28T12:00:00Z",
+    "contract_type": "put_options",
+    "maintenance_margin_scaling_factor": "0.00001",
+    "auction_start_time": "2025-10-27T13:51:02Z",
+    "insurance_fund_margin_contribution": "5",
+    "impact_size": 10000,
+    "maintenance_margin": "0.25",
+    "ui_config": {
+      "default_trading_view_candle": "120",
+      "leverage_slider_values": [
+        1,
+        2,
+        5,
+        10,
+        25,
+        50,
+        100,
+        200
+      ],
+      "price_clubbing_values": [
+        0.01,
+        0.1,
+        0.5,
+        1,
+        2.5
+      ],
+      "show_bracket_orders": false,
+      "sort_priority": 2,
+      "tags": [
+        "New"
+      ]
+    },
+    "basis_factor_max_limit": "10000",
+    "description": "BTC put option expiring on 28-10-2025",
+    "spot_index": {
+      "config": {
+        "price_alert_enabled": true,
+        "quoting_asset": "USD",
+        "service_id": 1,
+        "underlying_asset": "BTC"
+      },
+      "constituent_exchanges": [],
+      "constituent_indices": {
+        "expression": "${e1} * ${e2}",
+        "indices": {
+          "e1": ".DEXBTUSDT",
+          "e2": ".DEUSDTUSD"
+        }
+      },
+      "description": "",
+      "health_interval": 300,
+      "id": 1,
+      "impact_size": "1.000000000000000000",
+      "index_type": "spot_pair",
+      "is_composite": true,
+      "price_method": "orderbook",
+      "quoting_asset_id": 3,
+      "symbol": ".DEXBTUSD",
+      "tick_size": "0.500000000000000000",
+      "underlying_asset_id": 2
+    },
+    "trading_status": "operational",
+    "contract_value": "0.001"
+  },
+  "call_entry_price": 0.5,
+  "put_entry_price": 0.5,
+  "call_sl_price": 0.75,
+  "put_sl_price": 0.75,
+  "one_leg_hit_sl": true,
+  "timestamp": "2025-10-28T10:20:23.049438+05:30"
+}

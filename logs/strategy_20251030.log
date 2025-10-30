@@ -1,0 +1,20 @@
+[2025-10-30 19:30:30] [INFO] ✓ Strategy initialized
+[2025-10-30 19:30:30] [INFO] ======================================================================
+[2025-10-30 19:30:30] [INFO] EXECUTING SHORT STRADDLE ENTRY
+[2025-10-30 19:30:30] [INFO] ======================================================================
+[2025-10-30 19:30:30] [INFO] BTC Spot Price: $107,775.60
+[2025-10-30 19:30:30] [INFO] ATM Strike calculated: $107,800 (Spot: $107,775.60)
+[2025-10-30 19:30:31] [INFO] Found 0 BTC options expiring today
+[2025-10-30 19:30:31] [WARNING] ✗ ATM Call not found for strike 107800
+[2025-10-30 19:30:31] [WARNING] ✗ ATM Put not found for strike 107800
+[2025-10-30 19:30:31] [ERROR] Could not find ATM options, aborting entry
+[2025-10-30 19:37:01] [INFO] ✓ Strategy initialized
+[2025-10-30 19:37:01] [INFO] ======================================================================
+[2025-10-30 19:37:01] [INFO] EXECUTING SHORT STRADDLE ENTRY
+[2025-10-30 19:37:01] [INFO] ======================================================================
+[2025-10-30 19:37:02] [INFO] BTC Spot Price: $108,127.00
+[2025-10-30 19:37:02] [INFO] ATM Strike calculated: $108,200 (Spot: $108,127.00)
+[2025-10-30 19:37:03] [INFO] Found 0 BTC options expiring today
+[2025-10-30 19:37:03] [WARNING] ✗ ATM Call not found for strike 108200
+[2025-10-30 19:37:03] [WARNING] ✗ ATM Put not found for strike 108200
+[2025-10-30 19:37:03] [ERROR] Could not find ATM options, aborting entry

@@ -1,0 +1,44 @@
+[2025-10-24 11:19:17] [INFO] ✓ Strategy initialized
+[2025-10-24 11:19:17] [INFO] ======================================================================
+[2025-10-24 11:19:17] [INFO] EXECUTING SHORT STRADDLE ENTRY
+[2025-10-24 11:19:17] [INFO] ======================================================================
+[2025-10-24 11:19:18] [INFO] BTC Spot Price: $111,250.70
+[2025-10-24 11:19:18] [INFO] ATM Strike calculated: $111,200 (Spot: $111,250.70)
+[2025-10-24 11:19:21] [INFO] Found 85 BTC options expiring today
+[2025-10-24 11:19:21] [INFO] ✓ Found ATM Call: C-BTC-111200-241025 (ID: 156640)
+[2025-10-24 11:19:21] [INFO] ✓ Found ATM Put: P-BTC-111200-241025 (ID: 156639)
+[2025-10-24 11:19:21] [INFO] 
+--- Selling ATM Call ---
+[2025-10-24 11:19:21] [INFO] Placing SELL order: Product 156640, Size 1
+[2025-10-24 11:19:25] [INFO] ✓ Order placed successfully: {'meta': {}, 'result': {'created_at': '2025-10-24T05:49:24.569421Z', 'order_type': 'market_order', 'stop_price': None, 'bracket_order': None, 'average_fill_price': '410', 'product_symbol': 'C-BTC-111200-241025', 'bracket_stop_loss_price': None, 'state': 'closed', 'paid_commission': '0.03545429', 'id': 671362013, 'bracket_trail_amount': None, 'side': 'sell', 'commission': '0', 'updated_at': '2025-10-24T05:49:24.707991Z', 'cancellation_reason': None, 'limit_price': '0.5', 'reduce_only': False, 'mmp': 'disabled', 'stop_trigger_method': None, 'bracket_stop_loss_limit_price': None, 'bracket_take_profit_price': None, 'close_on_trigger': 'false', 'client_order_id': None, 'quote_size': None, 'unfilled_size': 0, 'stop_order_type': None, 'time_in_force': 'ioc', 'size': 1, 'user_id': 84253539, 'trail_amount': None, 'meta_data': {'cashflow': '0.41', 'ip': '101.0.63.178', 'otc': False, 'pnl': '-0', 'source': 'api'}, 'bracket_take_profit_limit_price': None, 'product_id': 156640}, 'success': True}
+[2025-10-24 11:19:25] [INFO] ✓ Call Entry: $410.00, SL: $615.00
+[2025-10-24 11:19:25] [INFO] Placing STOP LOSS order: Product 156640, Stop $615.00
+[2025-10-24 11:19:25] [INFO] ✓ Stop loss order placed successfully!
+[2025-10-24 11:19:25] [INFO]   Order ID: 671362016
+[2025-10-24 11:19:25] [INFO]   Stop Price: $615.00
+[2025-10-24 11:19:25] [INFO] 
+--- Selling ATM Put ---
+[2025-10-24 11:19:25] [INFO] Placing SELL order: Product 156639, Size 1
+[2025-10-24 11:19:30] [INFO] ✓ Order placed successfully: {'meta': {}, 'result': {'created_at': '2025-10-24T05:49:29.797202Z', 'order_type': 'market_order', 'stop_price': None, 'bracket_order': None, 'average_fill_price': '335', 'product_symbol': 'P-BTC-111200-241025', 'bracket_stop_loss_price': None, 'state': 'closed', 'paid_commission': '0.03544907', 'id': 671362019, 'bracket_trail_amount': None, 'side': 'sell', 'commission': '0', 'updated_at': '2025-10-24T05:49:30.190943Z', 'cancellation_reason': None, 'limit_price': '0.5', 'reduce_only': False, 'mmp': 'disabled', 'stop_trigger_method': None, 'bracket_stop_loss_limit_price': None, 'bracket_take_profit_price': None, 'close_on_trigger': 'false', 'client_order_id': None, 'quote_size': None, 'unfilled_size': 0, 'stop_order_type': None, 'time_in_force': 'ioc', 'size': 1, 'user_id': 84253539, 'trail_amount': None, 'meta_data': {'cashflow': '0.335', 'ip': '101.0.63.178', 'otc': False, 'pnl': '-0', 'source': 'api'}, 'bracket_take_profit_limit_price': None, 'product_id': 156639}, 'success': True}
+[2025-10-24 11:19:30] [INFO] ✓ Put Entry: $330.00, SL: $495.00
+[2025-10-24 11:19:31] [INFO] Placing STOP LOSS order: Product 156639, Stop $495.00
+[2025-10-24 11:19:31] [INFO] ✓ Stop loss order placed successfully!
+[2025-10-24 11:19:31] [INFO]   Order ID: 671362022
+[2025-10-24 11:19:31] [INFO]   Stop Price: $495.00
+[2025-10-24 11:19:31] [INFO] 
+======================================================================
+[2025-10-24 11:19:31] [INFO] SHORT STRADDLE OPENED SUCCESSFULLY
+[2025-10-24 11:19:31] [INFO] ======================================================================
+[2025-10-24 11:19:31] [INFO] Strike: $111,200
+[2025-10-24 11:19:31] [INFO] Call Premium: $410.00
+[2025-10-24 11:19:31] [INFO] Put Premium: $330.00
+[2025-10-24 11:19:31] [INFO] Max Profit: $740.00
+[2025-10-24 11:19:31] [INFO] Upper Breakeven: $111,940.00
+[2025-10-24 11:19:31] [INFO] Lower Breakeven: $110,460.00
+[2025-10-24 11:19:31] [INFO] ======================================================================
+[2025-10-24 15:56:27] [INFO] ✓ Strategy initialized
+[2025-10-24 16:30:32] [INFO] ✓ Strategy initialized
+[2025-10-24 16:37:19] [INFO] ✓ Strategy initialized
+[2025-10-24 16:39:17] [INFO] ✓ Strategy initialized
+[2025-10-24 16:41:56] [INFO] ✓ Strategy initialized
+[2025-10-24 16:55:50] [INFO] ✓ Strategy initialized

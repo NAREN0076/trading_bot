@@ -1,0 +1,77 @@
+[2025-10-27 11:12:45] [INFO] ✓ Strategy initialized
+[2025-10-27 11:12:45] [INFO] ======================================================================
+[2025-10-27 11:12:45] [INFO] SHORT STRADDLE STRATEGY STARTED
+[2025-10-27 11:12:45] [INFO] ======================================================================
+[2025-10-27 11:12:45] [INFO] Entry Time: 10:00 IST
+[2025-10-27 11:12:45] [INFO] Stop Loss: 50.0%
+[2025-10-27 11:12:45] [INFO] ======================================================================
+[2025-10-27 11:13:06] [INFO] 
+======================================================================
+[2025-10-27 11:13:06] [INFO] Strategy stopped by user
+[2025-10-27 11:13:06] [INFO] ======================================================================
+[2025-10-27 11:13:18] [INFO] ✓ Strategy initialized
+[2025-10-27 11:13:18] [INFO] ======================================================================
+[2025-10-27 11:13:18] [INFO] EXECUTING SHORT STRADDLE ENTRY
+[2025-10-27 11:13:18] [INFO] ======================================================================
+[2025-10-27 11:13:18] [INFO] BTC Spot Price: $115,615.00
+[2025-10-27 11:13:18] [INFO] ATM Strike calculated: $115,600 (Spot: $115,615.00)
+[2025-10-27 11:13:23] [INFO] Found 76 BTC options expiring today
+[2025-10-27 11:13:23] [INFO] ✓ Found ATM Call: C-BTC-115600-271025 (ID: 157104)
+[2025-10-27 11:13:23] [INFO] ✓ Found ATM Put: P-BTC-115600-271025 (ID: 157103)
+[2025-10-27 11:13:23] [INFO] 
+--- Selling ATM Call ---
+[2025-10-27 11:13:23] [INFO] Placing SELL order: Product 157104, Size 1
+[2025-10-27 11:13:23] [ERROR] ✗ Order placement failed: {"error":{"code":"ip_not_whitelisted_for_api_key","context":{"client_ip":"101.0.62.14"}},"success":false}
+[2025-10-27 11:13:23] [ERROR] Failed to sell call option
+[2025-10-27 11:31:34] [INFO] ✓ Strategy initialized
+[2025-10-27 11:31:34] [INFO] ======================================================================
+[2025-10-27 11:31:34] [INFO] EXECUTING SHORT STRADDLE ENTRY
+[2025-10-27 11:31:34] [INFO] ======================================================================
+[2025-10-27 11:31:35] [INFO] BTC Spot Price: $115,512.50
+[2025-10-27 11:31:35] [INFO] ATM Strike calculated: $115,600 (Spot: $115,512.50)
+[2025-10-27 11:31:40] [INFO] Found 76 BTC options expiring today
+[2025-10-27 11:31:40] [INFO] ✓ Found ATM Call: C-BTC-115600-271025 (ID: 157104)
+[2025-10-27 11:31:40] [INFO] ✓ Found ATM Put: P-BTC-115600-271025 (ID: 157103)
+[2025-10-27 11:31:40] [INFO] 
+--- Selling ATM Call ---
+[2025-10-27 11:31:40] [INFO] Placing SELL order: Product 157104, Size 1
+[2025-10-27 11:31:40] [ERROR] ✗ Order placement failed: {"error":{"code":"ip_not_whitelisted_for_api_key","context":{"client_ip":"101.0.62.14"}},"success":false}
+[2025-10-27 11:31:40] [ERROR] Failed to sell call option
+[2025-10-27 11:32:11] [INFO] ✓ Strategy initialized
+[2025-10-27 11:32:11] [INFO] ======================================================================
+[2025-10-27 11:32:11] [INFO] EXECUTING SHORT STRADDLE ENTRY
+[2025-10-27 11:32:11] [INFO] ======================================================================
+[2025-10-27 11:32:12] [INFO] BTC Spot Price: $115,485.60
+[2025-10-27 11:32:12] [INFO] ATM Strike calculated: $115,400 (Spot: $115,485.60)
+[2025-10-27 11:32:12] [INFO] Found 76 BTC options expiring today
+[2025-10-27 11:32:12] [INFO] ✓ Found ATM Call: C-BTC-115400-271025 (ID: 157095)
+[2025-10-27 11:32:12] [INFO] ✓ Found ATM Put: P-BTC-115400-271025 (ID: 157094)
+[2025-10-27 11:32:12] [INFO] 
+--- Selling ATM Call ---
+[2025-10-27 11:32:12] [INFO] Placing SELL order: Product 157095, Size 1
+[2025-10-27 11:32:17] [INFO] ✓ Order placed successfully: {'meta': {}, 'result': {'created_at': '2025-10-27T06:02:15.440118Z', 'order_type': 'market_order', 'stop_price': None, 'bracket_order': None, 'average_fill_price': '460', 'product_symbol': 'C-BTC-115400-271025', 'bracket_stop_loss_price': None, 'state': 'closed', 'paid_commission': '0.03679267', 'id': 671541725, 'bracket_trail_amount': None, 'side': 'sell', 'commission': '0', 'updated_at': '2025-10-27T06:02:15.992124Z', 'cancellation_reason': None, 'limit_price': '0.5', 'reduce_only': False, 'mmp': 'disabled', 'stop_trigger_method': None, 'bracket_stop_loss_limit_price': None, 'bracket_take_profit_price': None, 'close_on_trigger': 'false', 'client_order_id': None, 'quote_size': None, 'unfilled_size': 0, 'stop_order_type': None, 'time_in_force': 'ioc', 'size': 1, 'user_id': 84253539, 'trail_amount': None, 'meta_data': {'cashflow': '0.46', 'ip': '101.0.62.14', 'otc': False, 'pnl': '-0', 'source': 'api'}, 'bracket_take_profit_limit_price': None, 'product_id': 157095}, 'success': True}
+[2025-10-27 11:32:17] [INFO] ✓ Call Entry: $465.00, SL: $697.50
+[2025-10-27 11:32:17] [INFO] Placing STOP LOSS order: Product 157095, Stop $697.50
+[2025-10-27 11:32:18] [INFO] ✓ Stop loss order placed successfully!
+[2025-10-27 11:32:18] [INFO]   Order ID: 671541729
+[2025-10-27 11:32:18] [INFO]   Stop Price: $697.50
+[2025-10-27 11:32:18] [INFO] 
+--- Selling ATM Put ---
+[2025-10-27 11:32:18] [INFO] Placing SELL order: Product 157094, Size 1
+[2025-10-27 11:32:22] [INFO] ✓ Order placed successfully: {'meta': {}, 'result': {'created_at': '2025-10-27T06:02:21.163034Z', 'order_type': 'market_order', 'stop_price': None, 'bracket_order': None, 'average_fill_price': '370', 'product_symbol': 'P-BTC-115400-271025', 'bracket_stop_loss_price': None, 'state': 'closed', 'paid_commission': '0.03679439', 'id': 671541733, 'bracket_trail_amount': None, 'side': 'sell', 'commission': '0', 'updated_at': '2025-10-27T06:02:21.297148Z', 'cancellation_reason': None, 'limit_price': '0.5', 'reduce_only': False, 'mmp': 'disabled', 'stop_trigger_method': None, 'bracket_stop_loss_limit_price': None, 'bracket_take_profit_price': None, 'close_on_trigger': 'false', 'client_order_id': None, 'quote_size': None, 'unfilled_size': 0, 'stop_order_type': None, 'time_in_force': 'ioc', 'size': 1, 'user_id': 84253539, 'trail_amount': None, 'meta_data': {'cashflow': '0.37', 'ip': '101.0.62.14', 'otc': False, 'pnl': '-0', 'source': 'api'}, 'bracket_take_profit_limit_price': None, 'product_id': 157094}, 'success': True}
+[2025-10-27 11:32:22] [INFO] ✓ Put Entry: $370.00, SL: $555.00
+[2025-10-27 11:32:22] [INFO] Placing STOP LOSS order: Product 157094, Stop $555.00
+[2025-10-27 11:32:23] [INFO] ✓ Stop loss order placed successfully!
+[2025-10-27 11:32:23] [INFO]   Order ID: 671541734
+[2025-10-27 11:32:23] [INFO]   Stop Price: $555.00
+[2025-10-27 11:32:23] [INFO] 
+======================================================================
+[2025-10-27 11:32:23] [INFO] SHORT STRADDLE OPENED SUCCESSFULLY
+[2025-10-27 11:32:23] [INFO] ======================================================================
+[2025-10-27 11:32:23] [INFO] Strike: $115,400
+[2025-10-27 11:32:23] [INFO] Call Premium: $465.00
+[2025-10-27 11:32:23] [INFO] Put Premium: $370.00
+[2025-10-27 11:32:23] [INFO] Max Profit: $835.00
+[2025-10-27 11:32:23] [INFO] Upper Breakeven: $116,235.00
+[2025-10-27 11:32:23] [INFO] Lower Breakeven: $114,565.00
+[2025-10-27 11:32:23] [INFO] ======================================================================
